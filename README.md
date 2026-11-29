@@ -200,7 +200,7 @@ The backend can be deployed using a hosting service such as Render.
 Configure the following environment variables in the hosting dashboard:
 
 - `ATLASDB` – MongoDB Atlas connection string.
-- `DB_NAME` – Database name (`portfolio`, lowercase).
+- `DB_NAME` – Database name (`Portfolio`, Uppercase).
 - `PORT` – Server port, if required by the hosting environment.
 
 ### Frontend Deployment
